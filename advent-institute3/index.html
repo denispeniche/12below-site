@@ -62,8 +62,8 @@ header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-sha
 /* hero */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;padding:140px 0 90px;overflow:hidden;background:var(--ink)}
 .hero-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1497015289639-54688650d173?w=2400&q=80&auto=format") center top/cover no-repeat;transform:scaleX(-1)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,18,15,.93) 0%,rgba(22,18,15,.84) 36%,rgba(22,18,15,.3) 55%,rgba(22,18,15,.08) 100%),linear-gradient(0deg,rgba(22,18,15,.95) 0%,rgba(22,18,15,.6) 12%,transparent 24%),linear-gradient(180deg,rgba(22,18,15,.55) 0%,transparent 14%)}
-.hero-text{max-width:600px;text-align:center}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 50% 50%,rgba(22,18,15,.72) 0%,rgba(22,18,15,.45) 70%,rgba(22,18,15,.25) 100%),linear-gradient(0deg,rgba(22,18,15,.95) 0%,rgba(22,18,15,.5) 12%,transparent 26%),linear-gradient(180deg,rgba(22,18,15,.55) 0%,transparent 14%)}
+.hero-text{max-width:760px;margin:0 auto;text-align:center}
 .hero .wrap{position:relative;z-index:2}
 .hero .eyebrow{color:var(--gold);justify-content:center}
 .hero h1{color:#fff;font-size:clamp(2.4rem,4.6vw,4.2rem)}
