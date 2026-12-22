@@ -1,293 +1,553 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Teach With Us · Founding Faculty · Advent Institute</title>
-<meta name="description" content="Become Founding Faculty at Advent Institute. We produce your masterclass at no cost, you keep ownership of your work, and your teaching reaches learners in Portuguese, Spanish and English.">
-<meta property="og:title" content="Teach once. Multiply for a generation. · Advent Institute">
-<meta property="og:description" content="An invitation for pastors, professors and ministry leaders to join the Founding Faculty of Advent Institute.">
+<meta property="og:title" content="Teach once, multiply for generations · Advent Institute">
+<meta property="og:description" content="An invitation for pastors, professors and ministry leaders to join the Founding Faculty of Advent Institute">
 <meta property="og:type" content="website">
+<meta name="description" content="Join the Founding Faculty of Advent Institute. We produce your masterclass for free, you keep ownership, and your teaching reaches learners in three languages.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<style>
+:root{
+--gold:#E6AC4A; --gold-d:#C98E2C; --gold-soft:#FBF3E4;
+--ink:#16120F; --ink-2:#221C18; --ink-3:#2E2621;
+--text:#2A2420; --muted:#6E655D; --line:#E9E2D8; --paper:#FBF9F6; --white:#fff;
+--r:18px; --shadow:0 20px 50px -20px rgba(22,18,15,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,.display{font-family:"Archivo Black",sans-serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;color:var(--ink)}
+h2{font-size:clamp(2rem,4.2vw,3.2rem)}
+h3{font-size:1.12rem;font-weight:700;color:var(--ink);line-height:1.3}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.1rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:620px}
+section{padding:clamp(70px,10vw,120px) 0}
+.center{text-align:center}.center .lead{margin:0 auto}.center .eyebrow{justify-content:center}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:1rem 1.7rem;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:2px solid transparent}
+.btn-gold{background:var(--gold);color:var(--ink);box-shadow:0 10px 25px -10px rgba(230,172,74,.8)}
+.btn-gold:hover{background:#F0BB5E;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-line{border-color:var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s,color .3s;color:#fff}
+header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:1.5rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-size:1.25rem;letter-spacing:-.01em}
+.brand b{font-weight:700}.brand span{font-weight:400;opacity:.85}
+.logo-mark{width:30px;height:30px}
+.nav-links{display:flex;gap:1.6rem;font-size:.92rem;font-weight:500;white-space:nowrap}
+.brand,.btn{white-space:nowrap}
+.nav-links a{opacity:.85;transition:opacity .2s}.nav-links a:hover{opacity:1}
+.nav-right{display:flex;align-items:center;gap:1.1rem}
+.lang{font-size:.78rem;font-weight:600;letter-spacing:.08em;display:flex;gap:.5rem}
+.lang a{opacity:.55}.lang a.on{opacity:1}
+.nav .btn{padding:.7rem 1.25rem;font-size:.88rem}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;padding:140px 0 90px;overflow:hidden;background:var(--ink)}
+.hero-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1497015289639-54688650d173?w=2400&q=80&auto=format") center top/cover no-repeat;transform:scaleX(-1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,18,15,.93) 0%,rgba(22,18,15,.84) 36%,rgba(22,18,15,.3) 55%,rgba(22,18,15,.08) 100%),linear-gradient(0deg,rgba(22,18,15,.95) 0%,rgba(22,18,15,.6) 12%,transparent 24%),linear-gradient(180deg,rgba(22,18,15,.55) 0%,transparent 14%)}
+.hero-text{max-width:600px;text-align:center}
+.hero .wrap{position:relative;z-index:2}
+.hero .eyebrow{color:var(--gold);justify-content:center}
+.hero h1{color:#fff;font-size:clamp(2.4rem,4.6vw,4.2rem)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{color:rgba(255,255,255,.8);margin:1.4rem auto 2.2rem;font-size:1.15rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.4rem;justify-content:center}
+.chip{display:flex;align-items:center;gap:.55rem;padding:.6rem 1rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:.88rem;font-weight:500;backdrop-filter:blur(6px)}
+.chip svg{width:16px;height:16px;color:var(--gold)}
+.rec{position:absolute;right:4vw;bottom:90px;z-index:2;display:flex;align-items:center;gap:.6rem;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.15);padding:.55rem .9rem;border-radius:10px;font-size:.78rem;letter-spacing:.12em;font-weight:600}
+.rec i{width:9px;height:9px;border-radius:50%;background:#E5484D;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3.2rem}
+.compare{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;color:#fff;display:flex;align-items:flex-end;box-shadow:var(--shadow)}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.compare:hover img{transform:scale(1.04)}
+.compare::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,18,15,.92) 10%,rgba(22,18,15,.1) 70%)}
+.compare .c-body{position:relative;z-index:2;padding:2rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.16em;padding:.35rem .7rem;border-radius:6px;margin-bottom:.9rem}
+.compare.a .tag{background:rgba(255,255,255,.16)}
+.compare.b .tag{background:var(--gold);color:var(--ink)}
+.compare .display{color:#fff;font-size:clamp(1.8rem,3vw,2.4rem)}
+.compare p{color:rgba(255,255,255,.75);margin-top:.4rem}
+.compare.b{outline:3px solid var(--gold);outline-offset:-3px}
+.quote{margin:3.2rem auto 0;max-width:760px;text-align:center;font-size:clamp(1.25rem,2.2vw,1.6rem);font-weight:500;color:var(--ink);line-height:1.45}
+.quote strong{background:linear-gradient(transparent 62%,rgba(230,172,74,.45) 0)}
+
+/* benefits */
+.benefits{background:var(--paper)}
+.ben-top{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+.ben-photo{position:relative}
+.ben-photo img{border-radius:var(--r);box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.ben-badge{position:absolute;left:-24px;bottom:28px;background:#fff;border-radius:14px;padding:1rem 1.2rem;box-shadow:var(--shadow);display:flex;gap:.8rem;align-items:center;max-width:270px}
+.ben-badge .ic{flex:none}
+.ben-badge b{display:block;color:var(--ink);font-size:.95rem}
+.ben-badge small{color:var(--muted);font-size:.82rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.5rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.8rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(22,18,15,.35);border-color:transparent}
+.ic{width:48px;height:48px;border-radius:12px;background:var(--gold-soft);color:var(--gold-d);display:grid;place-items:center;margin-bottom:1.1rem}
+.ic svg{width:24px;height:24px}
+.card p{color:var(--muted);margin-top:.35rem;font-size:.97rem}
+
+/* terms */
+.terms{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.terms::before{content:"";position:absolute;width:700px;height:700px;right:-250px;top:-250px;background:radial-gradient(circle,rgba(230,172,74,.18),transparent 65%)}
+.terms h2{color:#fff}
+.terms .lead{color:rgba(255,255,255,.7)}
+.terms-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start;position:relative}
+.signed{margin-top:2rem;display:inline-flex;align-items:center;gap:.7rem;padding:.8rem 1.1rem;border:1px dashed rgba(230,172,74,.6);border-radius:12px;color:var(--gold);font-weight:600;font-size:.92rem}
+.signed svg{width:20px;height:20px}
+.term-list{display:grid;gap:1rem}
+.term{display:grid;grid-template-columns:auto 1fr;gap:1.3rem;padding:1.5rem 1.6rem;background:var(--ink-2);border:1px solid var(--ink-3);border-radius:16px;transition:border-color .25s}
+.term:hover{border-color:rgba(230,172,74,.5)}
+.term .n{font-family:"Archivo Black";font-size:1.5rem;color:var(--gold);line-height:1}
+.term h3{color:#fff}
+.term p{color:rgba(255,255,255,.65);font-size:.95rem;margin-top:.2rem}
+.term mark{background:rgba(230,172,74,.18);color:var(--gold);padding:0 .3rem;border-radius:4px}
+
+/* start small */
+.small-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:center}
+.small-photo{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.small-photo img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.small-photo .float{position:absolute;right:20px;top:20px;background:var(--gold);color:var(--ink);border-radius:14px;padding:1rem 1.2rem;text-align:center}
+.small-photo .float b{display:block;font-family:"Archivo Black";font-size:1.9rem;line-height:1}
+.small-photo .float small{font-weight:600;font-size:.8rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.4rem}
+.fact{padding:1.4rem;border-radius:16px;border:1px solid var(--line);background:#fff}
+.fact .big{font-family:"Archivo Black";font-size:1.55rem;color:var(--ink);line-height:1.1}
+.fact p{color:var(--muted);font-size:.93rem;margin-top:.35rem}
+
+/* how */
+.how{background:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:3.5rem;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:29px;left:10%;right:10%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.step{text-align:center;position:relative}
+.step .dot{width:60px;height:60px;border-radius:50%;background:#fff;border:2px solid var(--gold);display:grid;place-items:center;margin:0 auto 1.2rem;font-family:"Archivo Black";font-size:1.25rem;color:var(--ink);transition:background .25s}
+.step:hover .dot,.step.last .dot{background:var(--gold)}
+.step p{color:var(--muted);font-size:.93rem;margin-top:.25rem}
+.church{margin-top:5rem;display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.church img{width:100%;height:100%;object-fit:cover;min-height:340px}
+.church .cb{padding:clamp(2rem,4vw,3.4rem);display:flex;flex-direction:column;justify-content:center}
+.church h3{font-family:"Archivo Black";font-weight:400;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.15}
+.church p{color:var(--muted);margin-top:1rem}
+.church .note{margin-top:1.4rem;padding:1rem 1.1rem;background:var(--gold-soft);border-radius:12px;font-size:.93rem;color:var(--text);display:flex;gap:.7rem}
+.church .note svg{flex:none;width:20px;height:20px;color:var(--gold-d);margin-top:2px}
+
+/* resources */
+.res-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.res-head a.more{font-weight:700;color:var(--gold-d);border-bottom:2px solid var(--gold);padding-bottom:2px}
+.docs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.6rem}
+.doc{border:1px solid var(--line);border-radius:16px;padding:1.6rem;display:flex;flex-direction:column;gap:.6rem;transition:all .25s;background:#fff}
+.doc:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(22,18,15,.35)}
+.doc .ic{margin-bottom:.4rem}
+.doc p{color:var(--muted);font-size:.92rem;flex:1}
+.doc .pdf{font-size:.75rem;font-weight:700;letter-spacing:.1em;color:var(--gold-d);display:flex;justify-content:space-between}
+
+/* faq */
+.faq{background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+.faq-side p{color:var(--muted);margin-top:1rem}
+.faq-side .contact{margin-top:1.8rem;display:flex;gap:.9rem;align-items:center;padding:1.1rem;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.faq-side .contact img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.faq-side .contact b{display:block;color:var(--ink);font-size:.95rem}
+.faq-side .contact a{color:var(--gold-d);font-weight:600;font-size:.9rem}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;transition:border-color .2s}
+details[open]{border-color:var(--gold)}
+summary{list-style:none;cursor:pointer;padding:1.2rem 1.4rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;font-weight:400;color:var(--gold-d);transition:transform .25s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 1.4rem 1.3rem;color:var(--muted)}
+
+/* seats */
+.seats{position:relative;color:#fff;background:var(--ink);overflow:hidden}
+.seats-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=2000&q=75&auto=format&fit=crop") center/cover;opacity:.22}
+.seats .wrap{position:relative}
+.seats h2{color:#fff}
+.seats .lead{color:rgba(255,255,255,.72)}
+.seats-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
+.meter{margin-top:2.4rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:1.6rem;backdrop-filter:blur(6px)}
+.meter-top{display:flex;justify-content:space-between;align-items:baseline}
+.meter-top b{font-family:"Archivo Black";font-size:2.4rem;color:var(--gold);font-weight:400}
+.meter-top span{color:rgba(255,255,255,.7);font-size:.9rem}
+.seat-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin-top:1.1rem}
+.seat-dots i{aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.14)}
+.seat-dots i.taken{background:var(--gold)}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.perk{padding:1.5rem;border-radius:16px;background:rgba(22,18,15,.65);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(8px)}
+.perk .ic{background:rgba(230,172,74,.14);color:var(--gold)}
+.perk h3{color:#fff}
+.perk p{color:rgba(255,255,255,.65);font-size:.93rem;margin-top:.3rem}
+
+/* final */
+.final{position:relative;padding:clamp(90px,12vw,150px) 0;color:#fff;text-align:center;overflow:hidden;background:var(--ink)}
+.final-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1515295411605-71de55c34a9d?w=2000&q=80&auto=format&fit=crop") center 30%/cover}
+.final::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,18,15,.95),rgba(22,18,15,.7))}
+.final .wrap{position:relative;z-index:2}
+.final h2{color:#fff;font-size:clamp(2.2rem,5vw,4rem);max-width:820px;margin:0 auto}
+.final p{color:rgba(255,255,255,.75);font-size:1.2rem;margin:1.2rem 0 2.4rem}
+.final .hero-ctas{justify-content:center}
+
+/* footer */
+footer{background:#0F0C0A;color:rgba(255,255,255,.65);padding:3rem 0;font-size:.92rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+footer .brand{color:#fff}
+footer .foot-links{display:flex;gap:1.6rem;flex-wrap:wrap}
+footer a:hover{color:var(--gold)}
+
+/* sticky mobile cta */
+.m-cta{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.rec i{animation:none}}
+
+/* responsive */
+@media (max-width:1180px){.nav-links{display:none}}
+@media (max-width:1000px){
+.hero::after{background:rgba(22,18,15,.78)}
+.hero-text{margin:0 auto}
+.nav-links{display:none}
+.ben-top,.terms-grid,.small-grid,.faq-grid,.seats-grid{grid-template-columns:1fr;gap:2.6rem}
+.cards{grid-template-columns:1fr 1fr}
+.docs{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr;gap:0;text-align:left}
+.steps::before{left:29px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--gold) 0 8px,transparent 8px 16px)}
+.step{display:grid;grid-template-columns:60px 1fr;gap:1.2rem;text-align:left;padding-bottom:1.6rem;align-items:center}
+.step .dot{margin:0}
+.church{grid-template-columns:1fr}
+.ben-badge{left:16px}
+.small-photo img{aspect-ratio:16/11}
+}
+@media (max-width:640px){
+.why-grid,.cards,.docs,.perks,.facts{grid-template-columns:1fr}
+.compare{min-height:340px}
+.lang{display:none}
+.nav .btn{display:none}
+.rec{display:none}
+.hero{min-height:auto;padding-top:120px}
+.m-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.5);transform:translateY(120%);transition:transform .3s}
+.m-cta.show{transform:none}
+footer{padding-bottom:6rem}
+}
+</style>
 </head>
-<body>
+<body id="top">
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Advent Institute home"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="9" r="5.5" fill="#E6AC4A"/><g fill="currentColor"><circle cx="25" cy="23" r="5.5"/><circle cx="39" cy="23" r="5.5"/><circle cx="18" cy="37" r="5.5"/><circle cx="32" cy="37" r="5.5"/><circle cx="46" cy="37" r="5.5"/><circle cx="11" cy="51" r="5.5"/><circle cx="25" cy="51" r="5.5"/><circle cx="39" cy="51" r="5.5"/><circle cx="53" cy="51" r="5.5"/></g></svg><b>advent</b><span>institute</span></a>
-    <nav class="nav" aria-label="Main">
-      <a href="#why">Why teach</a>
-      <a href="#benefits">What you receive</a>
-      <a href="#founding">Founding Faculty</a>
-      <a href="#how">How it works</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="header-right">
-      <div class="lang"><a href="#" aria-current="true">EN</a> · <a href="#">PT</a> · <a href="#">ES</a></div>
-      <a class="btn btn-gold btn-sm" href="apply.html">Apply to Teach</a>
-    </div>
-  </div>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"/><path d="M16 4a4 4 0 0 1 0 8M22 21v-1a6 6 0 0 0-4-5.6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+<symbol id="i-mega" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+</svg>
+
+<header id="hdr">
+<div class="wrap nav">
+<a href="#top" class="brand" aria-label="Advent Institute">
+<svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="9" r="5.5" fill="#E6AC4A"/><g fill="currentColor"><circle cx="25" cy="23" r="5.5"/><circle cx="39" cy="23" r="5.5"/><circle cx="18" cy="37" r="5.5"/><circle cx="32" cy="37" r="5.5"/><circle cx="46" cy="37" r="5.5"/><circle cx="11" cy="51" r="5.5"/><circle cx="25" cy="51" r="5.5"/><circle cx="39" cy="51" r="5.5"/><circle cx="53" cy="51" r="5.5"/></g></svg>
+<span><b>advent</b> <span>institute</span></span>
+</a>
+<nav class="nav-links" aria-label="Page sections">
+<a href="#why">Why teach</a>
+<a href="#benefits">What you receive</a>
+<a href="#founding">Founding Faculty</a>
+<a href="#how">How it works</a>
+<a href="#faq">FAQ</a>
+</nav>
+<div class="nav-right">
+<div class="lang"><a href="#" class="on">EN</a><a href="#">PT</a><a href="#">ES</a></div>
+<a href="/advent-institute3/apply" class="btn btn-gold">Apply to Teach</a>
+</div>
+</div>
 </header>
-
-<main id="top">
 
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap">
-    <div class="hero-copy">
-      <div class="eyebrow">Founding Faculty · Now inviting</div>
-      <h1 class="h1">Teach once<br>Multiply for a generation</h1>
-      <p class="lead">Join our Founding Faculty. We produce your masterclass for free, you keep ownership, and your teaching reaches learners in three languages</p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="apply.html">Apply to Teach</a>
-        <a class="btn btn-line" href="#how">See how it works</a>
-      </div>
-      <div class="hero-points"><span>No cost to you</span><span>You keep ownership</span><span>Three languages</span></div>
-    </div>
-  </div>
+<div class="hero-bg" role="img" aria-label="A camera in focus, recording a teacher in front of a bookshelf"></div>
+<div class="wrap"><div class="hero-text">
+<div class="eyebrow">Founding Faculty · Now inviting</div>
+<h1>Teach once<br><em>Multiply</em> for generations</h1>
+<p class="lead">Join our Founding Faculty. We produce your masterclass for free, you keep ownership, and your teaching reaches learners in three languages</p>
+<div class="hero-ctas">
+<a href="/advent-institute3/apply" class="btn btn-gold">Apply to Teach <svg><use href="#i-arrow"/></svg></a>
+<a href="#how" class="btn btn-ghost"><svg><use href="#i-play"/></svg> See how it works</a>
+</div>
+<div class="chips">
+<span class="chip"><svg><use href="#i-check"/></svg>No cost to you</span>
+<span class="chip"><svg><use href="#i-check"/></svg>You keep ownership</span>
+<span class="chip"><svg><use href="#i-globe"/></svg>English · Português · Español</span>
+</div>
+</div>
+</div>
 </section>
 
 <!-- WHY -->
-<section class="section dark" id="why">
-  <div class="wrap">
-    <div class="head" style="max-width:980px">
-      <div class="eyebrow">Why teach here</div>
-      <h2 class="h2" style="font-size:clamp(36px,4.6vw,60px);line-height:1.04">A sermon reaches the room. A masterclass reaches the world</h2>
-    </div>
-    <div class="compare">
-      <div class="sermon">
-        <span class="tag">THE SERMON</span>
-        <span class="big">Heard once</span>
-        <p>By the people in the room that day</p>
-      </div>
-      <div class="master">
-        <span class="tag">THE MASTERCLASS</span>
-        <span class="big">Watched for years</span>
-        <p>In three languages, by learners you may never meet</p>
-      </div>
-    </div>
-    <p class="why-close">Great leaders develop other leaders. This is how your ministry multiplies</p>
-  </div>
+<section id="why">
+<div class="wrap">
+<div class="center rv">
+<div class="eyebrow">Why teach here</div>
+<h2>A sermon reaches the room<br>A masterclass reaches the world</h2>
+</div>
+<div class="why-grid">
+<div class="compare a rv">
+<img src="https://images.unsplash.com/photo-1720960292979-e83a74dc4586?w=1200&q=75&auto=format&fit=crop" alt="A speaker preaching on stage to a congregation" loading="lazy">
+<div class="c-body">
+<span class="tag">THE SERMON</span>
+<div class="display">Heard once</div>
+<p>By the people in the room that day</p>
+</div>
+</div>
+<div class="compare b rv">
+<img src="https://images.unsplash.com/photo-1758270704587-43339a801396?w=1200&q=75&auto=format&fit=crop" alt="Learners watching a lecture" loading="lazy">
+<div class="c-body">
+<span class="tag">THE MASTERCLASS</span>
+<div class="display">Watched for years</div>
+<p>In three languages, by learners you may never meet</p>
+</div>
+</div>
+</div>
+<p class="quote rv">Great leaders develop other leaders. <strong>This is how your ministry multiplies</strong></p>
+</div>
 </section>
 
 <!-- BENEFITS -->
-<section class="section" id="benefits">
-  <div class="wrap">
-    <div class="head">
-      <div class="eyebrow">What you receive</div>
-      <h2 class="h2">You bring the teaching. We handle everything else</h2>
-    </div>
-    <div class="grid g3">
-      <div class="card">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></span>
-        <h3>Professional production, free</h3>
-        <p>Filming, editing and a trailer. You just teach</p>
-      </div>
-      <div class="card">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        <h3>Your work stays yours</h3>
-        <p>A non-exclusive licence. You keep your IP</p>
-      </div>
-      <div class="card">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
-        <h3>Your own branded space</h3>
-        <p>Your own faculty page and learning community</p>
-      </div>
-      <div class="card">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
-        <h3>Assets you can reuse</h3>
-        <p>Clips for your social media, and later a book through Advent Press</p>
-      </div>
-      <div class="card">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 7 5-3 5 3-1.5-7"/></svg></span>
-        <h3>Credentials and recognition</h3>
-        <p>Founding Faculty status, a teaching credential and a letter of contribution</p>
-      </div>
-      <div class="card">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><path d="M16 4.5a3.5 3.5 0 010 7"/><path d="M18 14c2.2.6 3.5 2.8 3.5 6"/></svg></span>
-        <h3>Seats for your people</h3>
-        <p>Free membership seats for your church or students</p>
-      </div>
-    </div>
-  </div>
+<section id="benefits" class="benefits">
+<div class="wrap">
+<div class="ben-top">
+<div class="rv">
+<div class="eyebrow">What you receive</div>
+<h2>You bring the teaching<br>We handle everything else</h2>
+<p class="lead" style="margin-top:1.2rem">A professional crew, a polished course and a home for your work, at no cost to you</p>
+<div style="margin-top:2rem"><a href="/advent-institute3/apply" class="btn btn-gold">Apply to Teach <svg><use href="#i-arrow"/></svg></a></div>
+</div>
+<div class="ben-photo rv">
+<img src="https://images.unsplash.com/photo-1632187981988-40f3cbaeef5e?w=1200&q=75&auto=format&fit=crop" alt="A professional film crew recording an interview on set" loading="lazy">
+<div class="ben-badge"><div class="ic" style="margin:0"><svg><use href="#i-camera"/></svg></div><div><b>Filming, editing, trailer</b><small>Produced by our team, free</small></div></div>
+</div>
+</div>
+<div class="cards">
+<div class="card rv"><div class="ic"><svg><use href="#i-camera"/></svg></div><h3>Professional production, free</h3><p>Filming, editing and a trailer. You just teach</p></div>
+<div class="card rv"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Your work stays yours</h3><p>A non-exclusive licence. You keep your IP</p></div>
+<div class="card rv"><div class="ic"><svg><use href="#i-home"/></svg></div><h3>Your own branded space</h3><p>Your own faculty page and learning community</p></div>
+<div class="card rv"><div class="ic"><svg><use href="#i-layers"/></svg></div><h3>Assets you can reuse</h3><p>Clips for your social media, and later a book through Advent Press</p></div>
+<div class="card rv"><div class="ic"><svg><use href="#i-award"/></svg></div><h3>Credentials and recognition</h3><p>Founding Faculty status, a teaching credential and a letter of contribution</p></div>
+<div class="card rv"><div class="ic"><svg><use href="#i-users"/></svg></div><h3>Seats for your people</h3><p>Free membership seats for your church or students</p></div>
+</div>
+</div>
 </section>
 
-<!-- FOUNDING FACULTY -->
-<section class="section alt" id="founding">
-  <div class="wrap founding">
-    <div class="founding-left">
-      <div class="eyebrow">The Founding Faculty program</div>
-      <h2 class="h2">A share in what you help build</h2>
-      <p class="lead" style="font-size:19px">Memberships open later, but your founding terms go into your signed agreement from day one</p>
-      <div class="note">
-        <b>IN WRITING, BEFORE YOU RECORD</b>
-        <span>Your terms are signed before your recording day</span>
-      </div>
-    </div>
-    <ul class="terms">
-      <li><span class="n">01</span><div><h3>Faculty royalty pool</h3><p>[X]% of membership revenue, shared by minutes watched</p></div></li>
-      <li><span class="n">02</span><div><h3>Founding rate, for as long as you teach</h3><p>The first [20] instructors keep a higher share</p></div></li>
-      <li><span class="n">03</span><div><h3>Referral commission</h3><p>Earn [X]% on members you invite</p></div></li>
-      <li><span class="n">04</span><div><h3>A transparent dashboard</h3><p>Watch enrollments and earnings grow in real time</p></div></li>
-    </ul>
-  </div>
+<!-- TERMS -->
+<section class="terms" id="founding">
+<div class="wrap terms-grid">
+<div class="rv">
+<div class="eyebrow" style="color:var(--gold)">The Founding Faculty program</div>
+<h2>A share in what you help build</h2>
+<p class="lead" style="margin-top:1.2rem">Memberships open later, but your founding terms go into your signed agreement from day one</p>
+<div class="signed"><svg><use href="#i-pen"/></svg>In writing, signed before your recording day</div>
+</div>
+<div class="term-list">
+<div class="term rv"><div class="n">01</div><div><h3>Faculty royalty pool</h3><p><mark>[X]%</mark> of membership revenue, shared by minutes watched</p></div></div>
+<div class="term rv"><div class="n">02</div><div><h3>Founding rate, for as long as you teach</h3><p>The first <mark>[20]</mark> instructors keep a higher share</p></div></div>
+<div class="term rv"><div class="n">03</div><div><h3>Referral commission</h3><p>Earn <mark>[X]%</mark> on members you invite</p></div></div>
+<div class="term rv"><div class="n">04</div><div><h3>A transparent dashboard</h3><p>Watch enrollments and earnings grow in real time</p></div></div>
+</div>
+</div>
 </section>
 
 <!-- START SMALL -->
-<section class="section">
-  <div class="wrap">
-    <div class="head">
-      <div class="eyebrow">Start small</div>
-      <h2 class="h2">Your first step is one masterclass, not a semester</h2>
-    </div>
-    <div class="grid g4">
-      <div class="step-card"><span class="big">60–90 min</span><p>One focused masterclass to start</p></div>
-      <div class="step-card"><span class="big">One day</span><p>In our studio or at an event near you</p></div>
-      <div class="step-card"><span class="big">Already recorded?</span><p>We can edit your existing series into a course</p></div>
-      <div class="step-card"><span class="big">We help shape it</span><p>Outline, quizzes and workbook, drafted with you</p></div>
-    </div>
-  </div>
+<section>
+<div class="wrap small-grid">
+<div class="small-photo rv">
+<img src="https://images.unsplash.com/photo-1770097286213-6d6fc60f4cdf?w=1100&q=75&auto=format&fit=crop" alt="A teacher speaking with passion from a lectern" style="object-position:38% center" loading="lazy">
+<div class="float"><b>1 day</b><small>to record</small></div>
+</div>
+<div class="rv">
+<div class="eyebrow">Start small</div>
+<h2>Your first step is one masterclass, not a semester</h2>
+<div class="facts">
+<div class="fact"><div class="big">60–90 min</div><p>One focused masterclass to start</p></div>
+<div class="fact"><div class="big">One day</div><p>In our studio or at an event near you</p></div>
+<div class="fact"><div class="big">Already recorded?</div><p>We can edit your existing series into a course</p></div>
+<div class="fact"><div class="big">We help shape it</div><p>Outline, quizzes and workbook, drafted with you</p></div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="section alt" id="how">
-  <div class="wrap">
-    <div class="head">
-      <div class="eyebrow">How it works</div>
-      <h2 class="h2">From application to launch in five steps</h2>
-    </div>
-    <ol class="process grid g5">
-      <li><span class="dot">1</span><h3>Apply</h3><p>A ten-minute form</p></li>
-      <li><span class="dot">2</span><h3>Conversation</h3><p>A 30-minute call to shape your topic</p></li>
-      <li><span class="dot">3</span><h3>Sign</h3><p>Your Faculty Agreement, by e-signature</p></li>
-      <li><span class="dot">4</span><h3>Record</h3><p>One day. We handle the production</p></li>
-      <li><span class="dot">5</span><h3>Launch</h3><p>Your class goes live</p></li>
-    </ol>
-  </div>
+<!-- HOW -->
+<section id="how" class="how">
+<div class="wrap">
+<div class="center rv">
+<div class="eyebrow">How it works</div>
+<h2>From application to launch in five steps</h2>
+</div>
+<div class="steps">
+<div class="step rv"><div class="dot">1</div><div><h3>Apply</h3><p>A ten-minute form</p></div></div>
+<div class="step rv"><div class="dot">2</div><div><h3>Conversation</h3><p>A 30-minute call to shape your topic</p></div></div>
+<div class="step rv"><div class="dot">3</div><div><h3>Sign</h3><p>Your Faculty Agreement, by e-signature</p></div></div>
+<div class="step rv"><div class="dot">4</div><div><h3>Record</h3><p>One day. We handle the production</p></div></div>
+<div class="step last rv"><div class="dot">5</div><div><h3>Launch</h3><p>Your class goes live</p></div></div>
+</div>
+<div class="church rv">
+<img src="https://images.unsplash.com/photo-1651975414388-f33abc8f82a8?w=1100&q=75&auto=format&fit=crop" alt="A wide view of a modern church auditorium with stage lighting and screens" loading="lazy">
+<div class="cb">
+<h3>Not a replacement for the local church<br>A way to strengthen it</h3>
+<p>Your class becomes a resource your own congregation, students and colleagues can use</p>
+<div class="note"><svg><use href="#i-info"/></svg><span>Serve a conference or university? We'll help you seek their blessing first</span></div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- LOCAL CHURCH -->
-<section class="section">
-  <div class="wrap">
-    <div class="church">
-      <h2 class="h2">Not a replacement for the local church. <span>A way to strengthen it</span></h2>
-      <div>
-        <p>Your class becomes a resource your own congregation, students and colleagues can use</p>
-        <p>Serve a conference or university? We'll help you seek their blessing first</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- DOWNLOADS -->
-<section class="section" id="resources" style="padding-top:0">
-  <div class="wrap">
-    <div class="dl-head">
-      <div class="stack" style="gap:20px">
-        <div class="eyebrow">Read the details</div>
-        <h2 class="h2">Everything in the open</h2>
-      </div>
-      <a class="more" href="resources.html">All faculty resources →</a>
-    </div>
-    <div class="grid g4">
-      <a class="dl" href="resources.html#faculty-guide">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span>
-        <strong>Faculty Guide</strong><span>The program, benefits and recording process. PDF</span>
-      </a>
-      <a class="dl" href="resources.html#standards">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span>
-        <strong>Content &amp; Doctrinal Standards</strong><span>What we publish and how content is reviewed. PDF</span>
-      </a>
-      <a class="dl" href="resources.html#terms">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span>
-        <strong>Faculty Terms Summary</strong><span>Ownership, royalties and exit terms in plain language. PDF</span>
-      </a>
-      <a class="dl" href="resources.html#agreement">
-        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span>
-        <strong>Sample Faculty Agreement</strong><span>For review only. Your signed copy comes after approval. PDF</span>
-      </a>
-    </div>
-  </div>
+<!-- RESOURCES -->
+<section>
+<div class="wrap">
+<div class="res-head rv">
+<div><div class="eyebrow">Read the details</div><h2>Everything in the open</h2></div>
+<a href="/advent-institute3/resources" class="more">All faculty resources →</a>
+</div>
+<div class="docs">
+<a class="doc rv" href="/advent-institute3/resources#faculty-guide"><div class="ic"><svg><use href="#i-book"/></svg></div><h3>Faculty Guide</h3><p>The program, benefits and recording process</p><span class="pdf">PDF <span>→</span></span></a>
+<a class="doc rv" href="/advent-institute3/resources#standards"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Content &amp; Doctrinal Standards</h3><p>What we publish and how content is reviewed</p><span class="pdf">PDF <span>→</span></span></a>
+<a class="doc rv" href="/advent-institute3/resources#terms"><div class="ic"><svg><use href="#i-doc"/></svg></div><h3>Faculty Terms Summary</h3><p>Ownership, royalties and exit terms in plain language</p><span class="pdf">PDF <span>→</span></span></a>
+<a class="doc rv" href="/advent-institute3/resources#agreement"><div class="ic"><svg><use href="#i-pen"/></svg></div><h3>Sample Faculty Agreement</h3><p>For review only. Your signed copy comes after approval</p><span class="pdf">PDF <span>→</span></span></a>
+</div>
+</div>
 </section>
 
 <!-- FAQ -->
-<section class="section alt" id="faq">
-  <div class="wrap">
-    <div class="head">
-      <div class="eyebrow">Questions</div>
-      <h2 class="h2">What faculty usually ask</h2>
-    </div>
-    <div class="faq">
-      <details><summary>Does it cost me anything?</summary><p>No. We cover production, hosting and promotion</p></details>
-      <details><summary>Who owns my content?</summary><p>You do. We only receive a non-exclusive licence to publish it</p></details>
-      <details><summary>How am I compensated?</summary><p>Through the royalty pool and referral commission, at your founding rate</p></details>
-      <details><summary>I work for a conference or university. Can I still teach?</summary><p>Usually, yes. We'll help you request your employer's approval</p></details>
-      <details><summary>How much of my time does it take?</summary><p>A planning call and one recording day</p></details>
-      <details><summary>In which languages can I teach?</summary><p>Portuguese, Spanish or English, with French to follow</p></details>
-      <details><summary>What topics are you looking for?</summary><p>Bible, leadership, ministry, family, health, stewardship and more</p></details>
-      <details><summary>Can I leave the program later?</summary><p>Yes. The exit terms are in your agreement</p></details>
-    </div>
-  </div>
+<section id="faq" class="faq">
+<div class="wrap faq-grid">
+<div class="faq-side rv">
+<div class="eyebrow">Questions</div>
+<h2>What faculty usually ask</h2>
+<p>Still unsure? Talk with us before you apply. There's no commitment</p>
+<div class="contact">
+<div class="ic" style="margin:0"><svg><use href="#i-chat"/></svg></div>
+<div><b>Faculty team</b><a href="mailto:faculty@[YOUR DOMAIN]">faculty@[YOUR DOMAIN]</a></div>
+</div>
+</div>
+<div class="rv">
+<details open><summary>Does it cost me anything?</summary><p>No. We cover production, hosting and promotion</p></details>
+<details><summary>Who owns my content?</summary><p>You do. We only receive a non-exclusive licence to publish it</p></details>
+<details><summary>How am I compensated?</summary><p>Through the royalty pool and referral commission, at your founding rate</p></details>
+<details><summary>I work for a conference or university. Can I still teach?</summary><p>Usually, yes. We'll help you request your employer's approval</p></details>
+<details><summary>How much of my time does it take?</summary><p>A planning call and one recording day</p></details>
+<details><summary>In which languages can I teach?</summary><p>Portuguese, Spanish or English, with French to follow</p></details>
+<details><summary>What topics are you looking for?</summary><p>Bible, leadership, ministry, family, health, stewardship and more</p></details>
+<details><summary>Can I leave the program later?</summary><p>Yes. The exit terms are in your agreement</p></details>
+</div>
+</div>
 </section>
 
-<!-- FOUNDING SEATS · to update the counter, change data-total and data-taken below -->
-<section class="section dark" id="seats">
-  <div class="wrap seats-block">
-    <div class="seats-left">
-      <div class="eyebrow">Founding Faculty seats</div>
-      <h2 class="h2">Only <span id="seats-total-h">20</span> founding seats</h2>
-      <p class="lead">The first instructors to join receive benefits later faculty won't get</p>
-      <div class="seatmap" id="seatmap" data-total="20" data-taken="3" aria-hidden="true"></div>
-      <p class="seatcount"><b id="seats-open">17</b> of <span id="seats-total">20</span> seats still open</p>
-    </div>
-    <ul class="perks">
-      <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Founding rate, for as long as you teach</h3><p>A higher royalty share than later faculty, written into your agreement</p></div></li>
-      <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Founding Faculty badge</h3><p>On your profile and every class you teach</p></div></li>
-      <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Part of the launch</h3><p>Your class is included in our launch promotion to members</p></div></li>
-      <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>A voice in what we build</h3><p>Quarterly calls where founding faculty help shape the platform</p></div></li>
-    </ul>
-  </div>
+<!-- SEATS -->
+<section class="seats">
+<div class="seats-bg" aria-hidden="true"></div>
+<div class="wrap seats-grid">
+<div class="rv">
+<div class="eyebrow" style="color:var(--gold)">Founding Faculty seats</div>
+<h2>Only 20 founding seats</h2>
+<p class="lead" style="margin-top:1.2rem">The first instructors to join receive benefits later faculty won't get</p>
+<div class="meter">
+<div class="meter-top"><b id="seatsOpen">17</b><span>of 20 seats still open</span></div>
+<div class="seat-dots" id="seatDots" aria-hidden="true"></div>
+</div>
+<div style="margin-top:2rem"><a href="/advent-institute3/apply" class="btn btn-gold">Claim a founding seat <svg><use href="#i-arrow"/></svg></a></div>
+</div>
+<div class="perks">
+<div class="perk rv"><div class="ic"><svg><use href="#i-chart"/></svg></div><h3>Founding rate, for as long as you teach</h3><p>A higher royalty share than later faculty, written into your agreement</p></div>
+<div class="perk rv"><div class="ic"><svg><use href="#i-star"/></svg></div><h3>Founding Faculty badge</h3><p>On your profile and every class you teach</p></div>
+<div class="perk rv"><div class="ic"><svg><use href="#i-mega"/></svg></div><h3>Part of the launch</h3><p>Your class is included in our launch promotion to members</p></div>
+<div class="perk rv"><div class="ic"><svg><use href="#i-chat"/></svg></div><h3>A voice in what we build</h3><p>Quarterly calls where founding faculty help shape the platform</p></div>
+</div>
+</div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="cta">
-  <div class="wrap">
-    <h2 class="h2">Your teaching deserves more than one room</h2>
-    <p class="lead">Join the Founding Faculty of Advent Institute</p>
-    <div class="hero-actions" style="justify-content:center">
-      <a class="btn btn-gold" href="apply.html">Apply to Teach</a>
-      <a class="btn btn-line" href="[INFO SESSION LINK]">Join a 30-minute info session</a>
-    </div>
-  </div>
+<section class="final">
+<div class="final-bg" aria-hidden="true"></div>
+<div class="wrap rv">
+<h2>Your teaching deserves more than one room</h2>
+<p>Join the Founding Faculty of Advent Institute</p>
+<div class="hero-ctas">
+<a href="/advent-institute3/apply" class="btn btn-gold">Apply to Teach <svg><use href="#i-arrow"/></svg></a>
+<a href="[INFO SESSION LINK]" class="btn btn-ghost">Join a 30-minute info session</a>
+</div>
+</div>
 </section>
 
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="9" r="5.5" fill="#E6AC4A"/><g fill="currentColor"><circle cx="25" cy="23" r="5.5"/><circle cx="39" cy="23" r="5.5"/><circle cx="18" cy="37" r="5.5"/><circle cx="32" cy="37" r="5.5"/><circle cx="46" cy="37" r="5.5"/><circle cx="11" cy="51" r="5.5"/><circle cx="25" cy="51" r="5.5"/><circle cx="39" cy="51" r="5.5"/><circle cx="53" cy="51" r="5.5"/></g></svg><b>advent</b><span>institute</span><em>A US nonprofit learning ministry</em></a>
-    <nav aria-label="Footer">
-      <a href="mailto:faculty@[YOUR DOMAIN]">faculty@[YOUR DOMAIN]</a>
-      <a href="resources.html">Faculty resources</a>
-      <a href="apply.html">Apply to Teach</a>
-    </nav>
-  </div>
+<footer>
+<div class="wrap foot">
+<div>
+<a href="#top" class="brand"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="9" r="5.5" fill="#E6AC4A"/><g fill="currentColor"><circle cx="25" cy="23" r="5.5"/><circle cx="39" cy="23" r="5.5"/><circle cx="18" cy="37" r="5.5"/><circle cx="32" cy="37" r="5.5"/><circle cx="46" cy="37" r="5.5"/><circle cx="11" cy="51" r="5.5"/><circle cx="25" cy="51" r="5.5"/><circle cx="39" cy="51" r="5.5"/><circle cx="53" cy="51" r="5.5"/></g></svg><span><b>advent</b> <span>institute</span></span></a>
+<div style="margin-top:.5rem">A US nonprofit learning ministry</div>
+</div>
+<div class="foot-links">
+<a href="mailto:faculty@[YOUR DOMAIN]">faculty@[YOUR DOMAIN]</a>
+<a href="/advent-institute3/resources">Faculty resources</a>
+<a href="/advent-institute3/apply">Apply to Teach</a>
+</div>
+</div>
+<div class="wrap" style="margin-top:1.6rem;font-size:.78rem;opacity:.5">Photos: Unsplash (free licence)</div>
 </footer>
 
+<a href="/advent-institute3/apply" class="btn btn-gold m-cta" id="mcta">Apply to Teach <svg><use href="#i-arrow"/></svg></a>
+
 <script>
-  // Founding seat map: draws one dot per seat from data-total / data-taken
-  (function () {
-    var m = document.getElementById('seatmap'); if (!m) return;
-    var total = +m.dataset.total || 20, taken = +m.dataset.taken || 0;
-    for (var i = 0; i < total; i++) { var s = document.createElement('span'); s.className = 'seat' + (i < taken ? ' taken' : ''); m.appendChild(s); }
-    document.getElementById('seats-open').textContent = total - taken;
-    document.getElementById('seats-total').textContent = total;
-    document.getElementById('seats-total-h').textContent = total;
-  })();
+(function(){
+// Seats: change SEATS_OPEN to update the counter and dots
+var SEATS_TOTAL=20, SEATS_OPEN=17;
+document.getElementById('seatsOpen').textContent=SEATS_OPEN;
+var d=document.getElementById('seatDots');
+for(var i=0;i<SEATS_TOTAL;i++){var e=document.createElement('i');if(i<SEATS_TOTAL-SEATS_OPEN)e.className='taken';d.appendChild(e);}
+
+var hdr=document.getElementById('hdr'), m=document.getElementById('mcta');
+function onScroll(){var y=window.scrollY;hdr.classList.toggle('solid',y>40);m.classList.toggle('show',y>window.innerHeight*.8);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(el){io.observe(el);});
+} else els.forEach(function(el){el.classList.add('in');});
+})();
 </script>
 </body>
 </html>
